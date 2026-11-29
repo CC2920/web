@@ -3,39 +3,22 @@ title:  "Messages de la semaine"
 layout: "messages"
 ---
 
-## Soirée d’instruction 27 novembre
+## Soirée d’instruction 4 décembre
 - **Qui :** tous
 - **Heure :** de 18h30 à 21h15, vendredi soir
 - **Lieu :** [52 rue Saint-Rosaire, Gatineau](https://www.google.com/maps/search/52+rue+Saint-Rosaire,+Gatineau)
-- **Tenue :** C5 avec manteau. 
+- **Tenue :** C1 avec manteau, C5 pour ceux qui n’ont pas la tenue de parade, sinon  chemise blanche et pantalon noir si vous n’avez aucun uniforme. 
 
 [Guide des tenues](https://cc2920.us21.list-manage.com/track/click?u=eadebede776501f499284ae20&id=d92d722dc9&e=0b8a47f805)
 
 
 ## Activités à venir
-- 28 novembre : course d’orientation
 - 18 décembre : dernier vendredi avant les fêtes
 
 
-## Mots du commandant
-Pour donner suite aux récentes annonces, nous avons dû revoir la programmation du
-calendrier d'activités du corps de cadets. Le calendrier du site web est donc à jour pour
-le restant de l'année 2026. Les soirées de tir et de précision seront une semaine sur
-deux.
-
-
-## Course d’orientation 28 novembre
-- L’activité fait partie du programme d’instruction obligatoire pour tous les niveaux. Il s’agit d’un avant-midi de formation sur la navigation suivie d’une course d’orientation en après-midi.
-- L’information est disponible ici  : [Orienteering.pdf](https://1drv.ms/b/c/eec907a8a97cc844/IQAH8El7xFTuRp6RjGHCrgrhAck3kjAQyS5ij04fDA1EwFU?e=ChMQvS)
-
-
-## Habillement
-Nous avons reçu des pièces d’uniforme pour plusieurs cadets. La liste a été envoyé par courriel et sur Facebook avec les messages de la semaine. Présentez-vous au 52 St-Rosaire avec un parent ce mercredi entre 18h30 et 19h pour ramasser votre uniforme.
-
-
 ## Tir 
-- **Qui :** pour les cadets du biathlon seulement le 16 novembre
-- **Quand :** un lundi sur 2 de 18h15 à 21h. Pas de tir le 23 novembre
+- **Qui :** tous les cadets intéressés qui ont déjà tiré
+- **Quand :** un lundi sur 2 de 18h15 à 21h, incluant le 30 novembre
 - **Lieu :** [100 rue de la Baie, Gatineau](https://maps.app.goo.gl/DnFTU7ALrTDhjDoQ9)
 - **Tenue :** civile
 
@@ -49,10 +32,14 @@ Nous avons reçu des pièces d’uniforme pour plusieurs cadets. La liste a ét�
 
 ## Peloton de précision
 - **Qui :** tous les cadets intéressés
-- **Quand :** un mercredi sur 2 de 18h30 à 20h30, incluant le 25 novembre
+- **Quand :** un mercredi sur 2 de 18h30 à 20h30. Pas de PP le 2 décembre.
 - **Lieu :** [100 rue de la Baie, Gatineau](https://maps.app.goo.gl/DnFTU7ALrTDhjDoQ9)
 - **Tenue :** civile avec les bottes de parade si vous l’avez. Apportez une bouteille d’eau et des collations si vous le désirez.
   
+
+## Habillement
+Pas d’habillement le 2 décembre.
+
 
 ## Grand tirage du panier de Noël
 Le Comité de soutien du Corps de cadets 2920 de Gatineau organise une levée de fonds avec le tirage d'un magnifique **panier cadeau de Noël d'une valeur de 600 $**!
