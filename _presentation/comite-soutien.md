@@ -26,6 +26,7 @@ le-comite-soutien:
     - member:
       name: Mme Amina Hufane
       title: Administratrice
+      picture: "/docs/comite/CC2920-AminaHufane.jpg"
 
     - member:
       name: Mme Annie Thibodeau
@@ -51,7 +52,9 @@ le-comite-soutien:
       name: Mme Tytler Antoinette
       title: Administratrice
       
-
+    - member:
+      name: Mme Sarah Clément
+      title: Administratrice
 ---
 
 
