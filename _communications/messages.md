@@ -42,10 +42,21 @@ Pas d’habillement le 2 décembre.
 
 
 ## Grand tirage du panier de Noël
+
+> 📢 RAPPEL IMPORTANT : DERNIÈRE SEMAINE!
+>
+> La date limite pour remettre les billets et l'argent recueilli est le **vendredi 11 décembre 2026**.
+> Chaque cadet doit rapporter à la cantine :
+> - Tous les billets vendus;
+> - L'argent recueilli pour les billets vendus;
+> - Tous les billets invendus.
+> Merci de vous assurer que tout soit remis au plus tard le 11 décembre!
+
 Le Comité de soutien du Corps de cadets 2920 de Gatineau organise une levée de fonds avec le tirage d'un magnifique **panier cadeau de Noël d'une valeur de 600 $**!
 
 Nos cadets ont reçu lors de la soirée du 6 novembre une enveloppe contenant **30 billets à vendre au coût de 0,99 $ chacun**. Voici comment participer à cette belle initiative!
 
+[Contenu détaillé du panier de Noël](/docs/comite/panienoel2026)
 
 #### Comment fonctionne la vente?
 - Chaque cadet reçoit 30 billets à vendre.
@@ -54,12 +65,7 @@ Nos cadets ont reçu lors de la soirée du 6 novembre une enveloppe contenant **
 - Vous aimeriez en vendre davantage? Des billets supplémentaires sont disponibles à la cantine!
 
 
-#### Retour des billets et de l'argent
-
-Au plus tard le **11 décembre 2026**, chaque cadet doit remettre à la cantine :
-- Les billets vendus;
-- L'argent recueilli pour les billets vendus;
-- Tous les billets invendus.
+#### Tirage et prix pour les cadets
 
 **Le tirage aura lieu dans la soirée du 18 décembre 2026**, lors de l'activité spéciale de Noël.
 
