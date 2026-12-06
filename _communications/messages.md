@@ -3,11 +3,11 @@ title:  "Messages de la semaine"
 layout: "messages"
 ---
 
-## Soirée d’instruction 4 décembre
+## Soirée d’instruction 11 décembre
 - **Qui :** tous
 - **Heure :** de 18h30 à 21h15, vendredi soir
 - **Lieu :** [52 rue Saint-Rosaire, Gatineau](https://www.google.com/maps/search/52+rue+Saint-Rosaire,+Gatineau)
-- **Tenue :** C1 avec manteau, C5 pour ceux qui n’ont pas la tenue de parade, sinon  chemise blanche et pantalon noir si vous n’avez aucun uniforme. 
+- **Tenue :** C5 avec manteau. 
 
 [Guide des tenues](https://cc2920.us21.list-manage.com/track/click?u=eadebede776501f499284ae20&id=d92d722dc9&e=0b8a47f805)
 
@@ -18,7 +18,7 @@ layout: "messages"
 
 ## Tir 
 - **Qui :** tous les cadets intéressés qui ont déjà tiré
-- **Quand :** un lundi sur 2 de 18h15 à 21h, incluant le 30 novembre
+- **Quand :** un lundi sur 2 de 18h15 à 21h.  Pas de tir le 7 décembre.
 - **Lieu :** [100 rue de la Baie, Gatineau](https://maps.app.goo.gl/DnFTU7ALrTDhjDoQ9)
 - **Tenue :** civile
 
@@ -32,13 +32,13 @@ layout: "messages"
 
 ## Peloton de précision
 - **Qui :** tous les cadets intéressés
-- **Quand :** un mercredi sur 2 de 18h30 à 20h30. Pas de PP le 2 décembre.
+- **Quand :** un mercredi sur 2 de 18h30 à 20h30 incluant le 9 décembre.
 - **Lieu :** [100 rue de la Baie, Gatineau](https://maps.app.goo.gl/DnFTU7ALrTDhjDoQ9)
 - **Tenue :** civile avec les bottes de parade si vous l’avez. Apportez une bouteille d’eau et des collations si vous le désirez.
   
 
 ## Habillement
-Pas d’habillement le 2 décembre.
+Ouvert le 9 décembre.
 
 
 ## Grand tirage du panier de Noël
