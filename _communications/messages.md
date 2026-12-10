@@ -44,6 +44,7 @@ layout: "messages"
 
 ## Habillement
 Ouvert le 9 décembre.
+**Important :** Les parents doivent accompagner leur cadet lors de la visite à l'habillement.
 
 
 ## Grand tirage du panier de Noël
