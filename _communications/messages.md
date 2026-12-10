@@ -4,6 +4,7 @@ layout: "messages"
 ---
 
 ## Soirée d’instruction 11 décembre
+
 > ### Changement de locaux pour vendredi 11 décembre!
 > Restez à l’affût, nous annoncerons bientôt quel niveau ira à quel local ce vendredi, puisque nous n’avons pas accès à certains de nos locaux actuels!
 > On vous tient au courant aussi tôt que possible.
@@ -43,8 +44,8 @@ layout: "messages"
   
 
 ## Habillement
-Ouvert le 9 décembre.
-**Important :** Les parents doivent accompagner leur cadet lors de la visite à l'habillement.
+- Ouvert le 9 décembre.
+- **Important :** Les parents doivent accompagner leur cadet lors de la visite à l'habillement.
 
 
 ## Grand tirage du panier de Noël
