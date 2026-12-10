@@ -6,10 +6,8 @@ layout: "messages"
 ## Soirée d’instruction 11 décembre
 
 > ### Changement de locaux pour vendredi 11 décembre!
-> Restez à l’affût, nous annoncerons bientôt quel niveau ira à quel local ce vendredi, puisque nous n’avons pas accès à certains de nos locaux actuels!
-> On vous tient au courant aussi tôt que possible.
-> Merci de votre collaboration!
-
+> Veuillez noter que la soirée d’instruction aura exceptionnellement lieu au **[100 rue de la Baie, Gatineau](https://maps.app.goo.gl/DnFTU7ALrTDhjDoQ9)**
+> 
 - **Qui :** tous
 - **Heure :** de 18h30 à 21h15, vendredi soir
 - **Lieu :** ~~[52 rue Saint-Rosaire, Gatineau](https://www.google.com/maps/search/52+rue+Saint-Rosaire,+Gatineau)~~
