@@ -47,6 +47,8 @@ layout: "messages"
 - Ouvert le 9 décembre.
 - **Important :** Les parents doivent accompagner leur cadet lors de la visite à l'habillement.
 
+## Réception des hoodies
+Les hoodies commandés sont arrivés et seront distribués ce vendredi, 11 décembre. Les cadets pourront récupérer leurs vêtements à cette occasion.
 
 ## Grand tirage du panier de Noël
 
