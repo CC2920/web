@@ -21,7 +21,7 @@ le-personnel:
     email:
 
   - personnel:
-    picture: /docs/historique/MarcelleNgounou.jpg
+    picture: /docs/personnel/MarcelleNgounou.jpg
     name: Élof Marcelle Ngounou
     title: Officier d'administration
     email:
