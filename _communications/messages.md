@@ -3,65 +3,59 @@ title:  "Messages de la semaine"
 layout: "messages"
 ---
 
-## Soirée d’instruction 11 décembre
-
-> ### Changement de locaux pour vendredi 11 décembre!
-> Veuillez noter que la soirée d’instruction aura exceptionnellement lieu au **[100 rue de la Baie, Gatineau](https://maps.app.goo.gl/DnFTU7ALrTDhjDoQ9)**
-> 
+## Soirée d’instruction 18  décembre
 - **Qui :** tous
 - **Heure :** de 18h30 à 21h15, vendredi soir
-- **Lieu :** ~~[52 rue Saint-Rosaire, Gatineau](https://www.google.com/maps/search/52+rue+Saint-Rosaire,+Gatineau)~~
-- **Tenue :** C5 avec manteau. 
+- **Lieu :** [52 rue Saint-Rosaire, Gatineau](https://www.google.com/maps/search/52+rue+Saint-Rosaire,+Gatineau)
+- **Tenue :** Pyjamas 
 
 [Guide des tenues](https://cc2920.us21.list-manage.com/track/click?u=eadebede776501f499284ae20&id=d92d722dc9&e=0b8a47f805)
 
 
 ## Activités à venir
-- 18 décembre : dernier vendredi avant les fêtes
+- Inscription au EEO (Expédition Étoile Or):
+  - Les cadets désirant s'inscrire au EEO doivent le faire au plus tard le 18 décembre 2026.
+  - [Formulaire d’inscription à l'Expédition Étoile Or (EEO) du 29 au 31 janvier 2027](https://forms.cloud.microsoft/pages/responsepage.aspx?id=-2oSqwzmL062z8c1DHbchAZw-h8ElL1IoyNXign0vhxUN0s0RkhERFZJTlY2Wk1SU1FNREE3MDJVRy4u&route=shorturl)
+- Vendredi 8 janvier - cadets or et cadets-cadres seulement
+- Vendredi 15 janvier - retour pour tous et toutes.
 
 
 ## Tir 
-- **Qui :** tous les cadets intéressés qui ont déjà tiré
-- **Quand :** un lundi sur 2 de 18h15 à 21h.  Pas de tir le 7 décembre.
+- **Qui :** les cadets qui désirent faire la compétition régionale
+- **Quand :** lundi le 14 décembre, de 18 h 15 à 21 h.
 - **Lieu :** [100 rue de la Baie, Gatineau](https://maps.app.goo.gl/DnFTU7ALrTDhjDoQ9)
 - **Tenue :** civile
 
 
 ## Musique
 - **Qui :** tous les cadets intéressés
-- **Quand :** les dimanches de 8h45 à 13h.
+- **Quand :**  les dimanches de 8 h 45 à 13 h. (pratique le 20 décembre et le 10 janvier)
 - **Lieu :** [188 Alexandre-Taché, Gatineau](https://maps.app.goo.gl/2P8uYhaVri9YqjkJA)
 - **Tenue :** civile
   
 
 ## Peloton de précision
 - **Qui :** tous les cadets intéressés
-- **Quand :** un mercredi sur 2 de 18h30 à 20h30 incluant le 9 décembre.
+- **Quand :** un mercredi sur 2 de 18h30 à 20h30 - pas de pratique le 16 décembre
 - **Lieu :** [100 rue de la Baie, Gatineau](https://maps.app.goo.gl/DnFTU7ALrTDhjDoQ9)
 - **Tenue :** civile avec les bottes de parade si vous l’avez. Apportez une bouteille d’eau et des collations si vous le désirez.
   
 
 ## Habillement
-- Ouvert le 9 décembre.
+- Fermé le 16 décembre
 - **Important :** Les parents doivent accompagner leur cadet lors de la visite à l'habillement.
 
 ## Réception des hoodies
 Les hoodies commandés sont arrivés et seront distribués **vendredi, 18 décembre**. Les cadets pourront récupérer leurs vêtements à cette occasion.
 
 ## Grand tirage du panier de Noël
+### 📢 **RAPPEL IMPORTANT : DERNIER RAPPEL POUR LES BILLETS!**
+Les cadets qui n'ont pas encore remis leurs billets et l'argent recueilli sont priés de le faire : 
+- Ce lundi 14 décembre, lors de la soirée de tir, pour les cadets qui y participent;
+- Au plus tard le vendredi 18 décembre, au début de la soirée, avant le tirage.
 
-> 📢 RAPPEL IMPORTANT : DERNIÈRE SEMAINE!
->
-> La date limite pour remettre les billets et l'argent recueilli est le **vendredi 11 décembre 2026**.
-> Chaque cadet doit rapporter à la cantine :
-> - Tous les billets vendus;
-> - L'argent recueilli pour les billets vendus;
-> - Tous les billets invendus.
-> Merci de vous assurer que tout soit remis au plus tard le 11 décembre!
+Merci de rapporter tous les billets vendus, l'argent recueilli ainsi que les billets invendus.
 
-Le Comité de soutien du Corps de cadets 2920 de Gatineau organise une levée de fonds avec le tirage d'un magnifique **panier cadeau de Noël d'une valeur de 600 $**!
-
-Nos cadets ont reçu lors de la soirée du 6 novembre une enveloppe contenant **30 billets à vendre au coût de 0,99 $ chacun**. Voici comment participer à cette belle initiative!
 
 [Contenu détaillé du panier de Noël](/docs/comite/panienoel2026)
 
